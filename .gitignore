@@ -1,0 +1,23 @@
+# Binary
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build folder
+/bin
+/dist
+
+# VSCode
+.vscode/
+
+# Jetbrains
+.idea/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
