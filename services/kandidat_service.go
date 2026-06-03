@@ -5,9 +5,6 @@ import (
 	"tubes_bem_voting/models"
 )
 
-/*
-Menambahkan kandidat baru.
-*/
 func TambahKandidat(
 	arr *[20]models.Kandidat,
 	n *int,
@@ -40,9 +37,6 @@ func TambahKandidat(
 	}
 }
 
-/*
-Menghapus kandidat berdasarkan nama.
-*/
 func HapusKandidat(
 	arr *[20]models.Kandidat,
 	n *int,

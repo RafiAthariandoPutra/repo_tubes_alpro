@@ -5,17 +5,6 @@ import (
 	"tubes_bem_voting/models"
 )
 
-/*
-Spesifikasi:
-Menampilkan seluruh data kandidat dalam bentuk tabel.
-
-Input:
-- arr : array kandidat
-- n   : jumlah data aktif
-
-Output:
-- Tampilan tabel kandidat di terminal
-*/
 func TampilkanKandidat(arr *[20]models.Kandidat, n int) {
 	fmt.Println("\n===================================================")
 	fmt.Println("             DAFTAR KANDIDAT BEM")

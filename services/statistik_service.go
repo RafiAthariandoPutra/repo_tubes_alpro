@@ -5,9 +5,6 @@ import (
 	"tubes_bem_voting/models"
 )
 
-/*
-Fungsi rekursif menghitung total suara.
-*/
 func TotalSuaraRekursif(
 	arr *[20]models.Kandidat,
 	idx int,
@@ -21,9 +18,6 @@ func TotalSuaraRekursif(
 		TotalSuaraRekursif(arr, idx-1)
 }
 
-/*
-Menentukan pemenang voting.
-*/
 func TentukanPemenang(
 	arr *[20]models.Kandidat,
 	n int,

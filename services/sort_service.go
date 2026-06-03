@@ -2,12 +2,6 @@ package services
 
 import "tubes_bem_voting/models"
 
-/*
-   Selection Sort berdasarkan NoUrut.
-
-   asc = true  -> ascending
-   asc = false -> descending
-*/
 func SelectionSortNoUrut(
 	arr *[20]models.Kandidat,
 	n int,
@@ -47,12 +41,6 @@ func SelectionSortNoUrut(
 	}
 }
 
-/*
-   Insertion Sort berdasarkan JumlahSuara.
-
-   asc = true  -> ascending
-   asc = false -> descending
-*/
 func InsertionSortJumlahSuara(
 	arr *[20]models.Kandidat,
 	n int,

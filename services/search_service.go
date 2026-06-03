@@ -2,11 +2,6 @@ package services
 
 import "tubes_bem_voting/models"
 
-/*
-   Sequential Search berdasarkan Nama.
-
-   Menggunakan flag boolean tanpa break.
-*/
 func SequentialSearchNama(
 	arr *[20]models.Kandidat,
 	n int,
@@ -30,12 +25,6 @@ func SequentialSearchNama(
 	return idx
 }
 
-/*
-   Binary Search berdasarkan NoUrut.
-
-   Loop dihentikan menggunakan kondisi boolean found,
-   bukan menggunakan break.
-*/
 func BinarySearchNoUrut(
 	arr *[20]models.Kandidat,
 	n int,

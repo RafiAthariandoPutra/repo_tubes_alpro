@@ -5,9 +5,6 @@ import (
 	"tubes_bem_voting/models"
 )
 
-/*
-Melakukan voting menggunakan Binary Search.
-*/
 func Voting(
 	arr *[20]models.Kandidat,
 	n int,
